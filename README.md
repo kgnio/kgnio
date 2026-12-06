@@ -1,6 +1,6 @@
 <!-- Header -->
-<h2 align="center">👋 Hi, I'm <strong>Kagan</strong></h2>
-<h4 align="center">⚡ Automating workflows • Building bots • Crafting clean backend architectures</h4>
+<h2 align="center"> Hi, I'm <strong>Kagan</strong></h2>
+<h4 align="center"> Automating workflows • Building bots • Crafting clean backend architectures</h4>
 
 ---
 
