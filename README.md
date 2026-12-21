@@ -1,55 +1,39 @@
-<!-- Header -->
-<h2 align="center"> Hi, I'm <strong>Kagan</strong></h2>
-<h4 align="center"> Automating workflows • Building bots • Crafting clean backend architectures</h4>
+# Oğulkağan Mamak
+
+Full-Stack Developer & Computer Engineering Graduate Student
+
+I build software for real-world problems, with a focus on full-stack
+development, industrial digitalization, and developer tooling.
+
+## What I Do
+
+- Design and develop end-to-end business applications.
+- Build and maintain backend systems and REST APIs.
+- Automate repetitive workflows and operational processes.
+- Develop and maintain open-source tools.
+
+## Technology Stack
+
+| Area | Technologies |
+| --- | --- |
+| Frontend | React, Next.js, TypeScript, Tailwind CSS |
+| Backend | Node.js, Express, MongoDB, Redis, Socket.IO |
+| Infrastructure | Linux, Nginx, PM2, Docker |
+| Engineering | REST APIs, Git, CI/CD, GitHub Actions |
+
+## Interests
+
+Software Architecture · Industrial Digitalization · Developer Experience · AI Agents · Automation
+
+## GitHub Activity
+
+![GitHub Stats](https://kgnio-profile-card.vercel.app/api/card?user=kgnio&theme=midnight)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kgnio/github-contribution-garden/output/contribution-garden-dark.svg" />
+  <img alt="GitHub Contribution Garden" src="https://raw.githubusercontent.com/kgnio/github-contribution-garden/output/contribution-garden.svg" />
+</picture>
 
 ---
 
-## ✨ About Me  
-I'm a **full-stack developer** passionate about building developer tools, automating workflows, and crafting elegant full-stack solutions.  
-I write code that helps other developers write better code.  
-
----
-
-![GitHub Profile Stats](https://kgnio-profile-card.vercel.app/api/card?user=kgnio&theme=midnight)
-
----
-
-
-## 🔥 What I’m Focused On
-- 🚀 Building **clean, scalable full-stack applications**  
-- 🛠️ Automating **GitHub workflows** (forking, PRs, CI/CD, Docker)  
-- 🤖 Developing **bots and smart dev tools**  
-- 🌍 Contributing to **open-source projects**  
-
-💬 Ask me about: **Node.js**, **TypeScript**, **React**, **Npm**, **GitHub Actions**, **Docker**  
-🎯 2025 Goal: **Bring automation to 100+ open-source projects**  
-
----
-
-## 🛠️ Tech Stack
-
-```
-
-Frontend  : React · Next.js · TypeScript · Tailwind CSS · shadcn/ui
-Backend   : Node.js · Express · MongoDB · Mongoose
-DevOps    : Docker · GitHub Actions · Nginx · PM2 · (learning more Kubernetes)
-Other     : Git · Linux · Bash · REST APIs · Webhooks · CI/CD
-```
-
----
-
-## 🌱 Contribution Garden
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kgnio/github-contribution-garden/output/contribution-garden-dark.svg" />
-    <img alt="My GitHub contribution garden" src="https://raw.githubusercontent.com/kgnio/github-contribution-garden/output/contribution-garden.svg" />
-  </picture>
-</div>
-
----
-
-## 👀 Profile Views
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kgnio&label=Profile%20views&color=2ecc71&style=flat" alt="Profile Views" />
-</p>
+[LinkedIn](https://www.linkedin.com/in/ogulkagan-mamak/) · [Medium](https://medium.com/@kgnio)
