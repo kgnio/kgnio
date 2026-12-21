@@ -1,39 +1,44 @@
-# Oğulkağan Mamak
+<h1 align="center">Oğulkağan Mamak</h1>
 
-Full-Stack Developer & Computer Engineering Graduate Student
+<p align="center">
+  Full-Stack Developer · Computer Engineering Graduate Student
+</p>
 
-I build software for real-world problems, with a focus on full-stack
-development, industrial digitalization, and developer tooling.
+<p align="center">
+  Building software for real-world problems.<br/>
+  Focused on software engineering, industrial digitalization, and automation.
+</p>
 
-## What I Do
+<p align="center">
+  <a href="https://www.linkedin.com/in/ogulkagan-mamak/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="https://medium.com/@kgnio">Medium</a>
+</p>
 
-- Design and develop end-to-end business applications.
-- Build and maintain backend systems and REST APIs.
-- Automate repetitive workflows and operational processes.
-- Develop and maintain open-source tools.
+<p align="center">
+  <img width="100%" src="https://kgnio-profile-card.vercel.app/api/card?user=kgnio&theme=midnight" alt="GitHub Profile Statistics" />
+</p>
 
-## Technology Stack
+<h3 align="center">Technical Expertise</h3>
 
-| Area | Technologies |
-| --- | --- |
-| Frontend | React, Next.js, TypeScript, Tailwind CSS |
-| Backend | Node.js, Express, MongoDB, Redis, Socket.IO |
-| Infrastructure | Linux, Nginx, PM2, Docker |
-| Engineering | REST APIs, Git, CI/CD, GitHub Actions |
+<p align="center">
+  <strong>Frontend</strong><br/>
+  React · Next.js · TypeScript · Tailwind CSS
+</p>
 
-## Interests
+<p align="center">
+  <strong>Backend</strong><br/>
+  Node.js · Express · MongoDB · Redis · Socket.IO
+</p>
 
-Software Architecture · Industrial Digitalization · Developer Experience · AI Agents · Automation
+<p align="center">
+  <strong>Infrastructure</strong><br/>
+  Docker · Linux · Nginx · PM2 · GitHub Actions
+</p>
 
-## GitHub Activity
+<h3 align="center">Current Interests</h3>
 
-![GitHub Stats](https://kgnio-profile-card.vercel.app/api/card?user=kgnio&theme=midnight)
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kgnio/github-contribution-garden/output/contribution-garden-dark.svg" />
-  <img alt="GitHub Contribution Garden" src="https://raw.githubusercontent.com/kgnio/github-contribution-garden/output/contribution-garden.svg" />
-</picture>
-
----
-
-[LinkedIn](https://www.linkedin.com/in/ogulkagan-mamak/) · [Medium](https://medium.com/@kgnio)
+<p align="center">
+  Software Architecture · Industrial Digitalization<br/>
+  Developer Tooling · Open Source · AI Agents
+</p>
